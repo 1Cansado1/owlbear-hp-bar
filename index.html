@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Barra de Vida</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h2>Vida</h2>
+
+    <div class="hp-bar">
+      <div class="hp-fill" id="hpFill"></div>
+    </div>
+
+    <div class="controls">
+      <button onclick="changeHP(-10)">-</button>
+      <span id="hpText">100 / 100</span>
+      <button onclick="changeHP(10)">+</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

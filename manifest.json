@@ -1,0 +1,9 @@
+{
+  "name": "Barra de Vida Simples",
+  "version": "1.0.0",
+  "manifest_version": 1,
+  "author": "Seu Nome",
+  "description": "Extensão simples de barra de vida para tokens",
+  "icon": "https://cdn-icons-png.flaticon.com/512/833/833472.png",
+  "entry": "index.html"
+}
